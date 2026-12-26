@@ -1,0 +1,5 @@
+homepage: "https://antibotarmor.com"
+documentation: "https://antibotarmor.com/docs.html"
+versions:
+  - sha: c6ab0b8e3dec9b93bed721035abdb5b95fcf39c6
+    changeNotes: "Initial release of Antibot Armor Pro sGTM Bot Filter, Meta CAPI Deduplication & Webhook Safe-Pass Variable."
