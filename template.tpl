@@ -9,7 +9,7 @@ Google may provide), as modified from time to time.
 ___INFO___
 
 {
-  "type": "VARIABLE",
+  "type": "MACRO",
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
@@ -229,56 +229,199 @@ ___SERVER_PERMISSIONS___
             "type": 2,
             "listItem": [
               {
-                "type": 1,
-                "string": "x-antibot-armor-verdict"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-antibot-armor-verdict"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-antibot-armor-score"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-antibot-armor-score"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-adsec-bot-score"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-adsec-bot-score"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-antibot-armor-event-id"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-antibot-armor-event-id"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-armor-webhook-verified"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-armor-webhook-verified"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-shopify-hmac-sha256"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-shopify-hmac-sha256"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-shopify-topic"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-shopify-topic"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-hubspot-signature"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-hubspot-signature"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-hubspot-signature-v3"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-hubspot-signature-v3"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "stripe-signature"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "stripe-signature"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-ghl-signature"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-ghl-signature"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "x-device-bot"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "x-device-bot"
+                  }
+                ]
               },
               {
-                "type": 1,
-                "string": "user-agent"
+                "type": 3,
+                "mapKey": [
+                  {
+                    "type": 1,
+                    "string": "headerName"
+                  }
+                ],
+                "mapValue": [
+                  {
+                    "type": 1,
+                    "string": "user-agent"
+                  }
+                ]
               }
             ]
           }
@@ -295,6 +438,20 @@ ___SERVER_PERMISSIONS___
           "value": {
             "type": 1,
             "string": "specific"
+          }
+        },
+        {
+          "key": "headerAccess",
+          "value": {
+            "type": 1,
+            "string": "specific"
+          }
+        },
+        {
+          "key": "queryParameterAccess",
+          "value": {
+            "type": 1,
+            "string": "none"
           }
         }
       ]
